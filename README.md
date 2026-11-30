@@ -1,16 +1,16 @@
-# Mahmoud Elhoussiny — Portfolio
+# Mahmoud Elhoussiny — Personal Portfolio
 
-A responsive personal portfolio for AI, Machine Learning, and Bioinformatics opportunities.
+A responsive, dark-themed portfolio highlighting AI, Machine Learning, Bioinformatics, computational biology, and healthcare technology work.
 
-## Live deployment
-After GitHub Pages deployment completes, the site will be available at:
+## Publish with GitHub Pages
+1. Open **Settings → Pages** in this repository.
+2. Under **Build and deployment**, select **GitHub Actions** as the source.
+3. The workflow in `.github/workflows/pages.yml` publishes the static site automatically after pushes to `main`.
+
+Expected site URL:
 https://mahmoud320230115-alt.github.io/mahmoud-elhoussiny-portfoli/
-
-## Deployment
-This repository includes a GitHub Actions workflow at `.github/workflows/pages.yml`.
-In GitHub, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. Pushes to `main` will deploy the static portfolio automatically.
 
 ## Contact
 mahmoudelhusiny5@gmail.com
 
-The project details and metrics are based on the CV and information provided by Mahmoud. Social profile links are not fabricated.
+Project descriptions and research metrics are based on the CV and details supplied by Mahmoud. Unavailable social URLs and project repositories are not fabricated.
